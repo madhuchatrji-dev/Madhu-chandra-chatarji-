@@ -1,0 +1,6 @@
+{
+  "name": "Next-Gen Tuition Centre",
+  "description": "Administrative portal for Next-Gen Tuition Centre, Nandyal. Manage student attendance, track fees, automate parental progress reports, handle class notifications, and synchronize offline data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
